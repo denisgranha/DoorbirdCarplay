@@ -32,6 +32,8 @@ class Station(BaseHTTPRequestHandler):
             return self.challenge()
 
         url = urlsplit(self.path)
+        if url.path == "/bha-api/info.cgi" and self.options.no_api_operator:
+            return self.challenge()
         if url.path == "/bha-api/info.cgi":
             version = {"FIRMWARE": "000155", "RELAYS": RELAYS, "DEVICE-TYPE": "Mock station"}
             return self.reply_json({"RETURNCODE": "1", "VERSION": [version]})
@@ -90,6 +92,7 @@ def main() -> None:
     parser.add_argument("--user", default="abcdef0006")
     parser.add_argument("--password", default="secret")
     parser.add_argument("--no-watch-always", action="store_true", help="answer 204, as without the permission")
+    parser.add_argument("--no-api-operator", action="store_true", help="reject info.cgi, as firmware 000155 does")
     Station.options = parser.parse_args()
     print(f"Mock station on port {Station.options.port}. Press Ctrl+C to stop.", flush=True)
     try:

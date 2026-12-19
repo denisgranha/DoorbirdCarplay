@@ -111,6 +111,16 @@
         }
       }
     },
+    "The password is right, but the API operator permission is missing. Turn it on for this user in the DoorBird app, save, and try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La contraseña es correcta, pero falta el permiso Operador API. Actívalo para este usuario en la app de DoorBird, guarda y vuelve a intentarlo."
+          }
+        }
+      }
+    },
     "The station did not answer. Look at the gate before trying again.": {
       "localizations": {
         "es": {
@@ -131,12 +141,12 @@
         }
       }
     },
-    "The station rejected this user. Check the password, and check that the user has the API operator permission.": {
+    "The station rejected this username or password. Type the password again, and check that you created the user on the door station, not on the indoor monitor.": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "El videoportero ha rechazado a este usuario. Revisa la contraseña y que tenga el permiso Operador API."
+            "value": "El videoportero ha rechazado el usuario o la contraseña. Escribe otra vez la contraseña y comprueba que creaste el usuario en el videoportero, no en el monitor interior."
           }
         }
       }

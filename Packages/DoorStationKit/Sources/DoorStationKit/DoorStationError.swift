@@ -3,8 +3,9 @@ import Foundation
 public enum DoorStationError: Error, Codable, Equatable, Sendable {
     case notConfigured
     case stationNotFound
-    /// Wrong credentials, or a firmware that also demands the API operator permission.
     case unauthorized
+    /// The password is right, but this firmware lists the relays only to API operators.
+    case apiOperatorMissing
     /// The user is valid but lacks "Watch always".
     case permissionDenied
     case temporarilyLocked
@@ -23,7 +24,9 @@ extension DoorStationError: LocalizedError {
         case .stationNotFound:
             String(localized: "No door station found. Check that the iPhone is on your home Wi-Fi and that Local Network access is allowed in Settings, then search again.", bundle: .module)
         case .unauthorized:
-            String(localized: "The station rejected this user. Check the password, and check that the user has the API operator permission.", bundle: .module)
+            String(localized: "The station rejected this username or password. Type the password again, and check that you created the user on the door station, not on the indoor monitor.", bundle: .module)
+        case .apiOperatorMissing:
+            String(localized: "The password is right, but the API operator permission is missing. Turn it on for this user in the DoorBird app, save, and try again.", bundle: .module)
         case .permissionDenied:
             String(localized: "The user is valid but may not open the gate. Turn on \"Watch always\" for it in the DoorBird app.", bundle: .module)
         case .temporarilyLocked:
@@ -44,7 +47,7 @@ extension DoorStationError: LocalizedError {
         switch self {
         case .notConfigured: String(localized: "Set up in the app", bundle: .module)
         case .unauthorized: String(localized: "User rejected", bundle: .module)
-        case .permissionDenied: String(localized: "Permission missing", bundle: .module)
+        case .permissionDenied, .apiOperatorMissing: String(localized: "Permission missing", bundle: .module)
         case .temporarilyLocked, .busy: String(localized: "Try again soon", bundle: .module)
         case .stationNotFound, .unreachable: String(localized: "No connection", bundle: .module)
         case .timedOut: String(localized: "No answer", bundle: .module)

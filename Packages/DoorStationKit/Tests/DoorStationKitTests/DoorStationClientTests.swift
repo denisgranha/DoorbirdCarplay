@@ -1,21 +1,6 @@
 import XCTest
 @testable import DoorStationKit
 
-/// Answers from a closure and records what was asked.
-private actor StubTransport: HTTPTransport {
-    private(set) var urls: [URL] = []
-    private let reply: @Sendable (URL, StationCredential?) throws -> HTTPReply
-
-    init(reply: @escaping @Sendable (URL, StationCredential?) throws -> HTTPReply) {
-        self.reply = reply
-    }
-
-    func get(_ url: URL, credential: StationCredential?) async throws -> HTTPReply {
-        urls.append(url)
-        return try reply(url, credential)
-    }
-}
-
 final class DoorStationClientTests: XCTestCase {
     private let address = StationAddress("192.168.1.50")!
     private let credential = StationCredential(username: "abcdef0006", password: "secret")

@@ -60,6 +60,12 @@ struct StationStep: View {
                 Image(systemName: "exclamationmark.triangle.fill")
                     .foregroundStyle(.orange)
             }
+            if !setup.triedAddresses.isEmpty {
+                LabeledContent("Devices tried") {
+                    Text(verbatim: setup.triedAddresses.map(\.description).joined(separator: "\n"))
+                        .monospaced()
+                }
+            }
         }
     }
 }

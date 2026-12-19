@@ -241,6 +241,16 @@
         }
       }
     },
+    "Devices tried": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Equipos probados"
+          }
+        }
+      }
+    },
     "Does not move the gate. Turn Wi-Fi off to test the VPN.": {
       "localizations": {
         "es": {

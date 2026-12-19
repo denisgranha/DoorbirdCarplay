@@ -13,9 +13,6 @@ final class SetupModel {
         case failed(String)
     }
 
-    /// The station accepts about one API request per second.
-    private static let pauseBetweenRequests = Duration.milliseconds(1200)
-
     var step = SetupStep.welcome
     var username: String { didSet { if username != oldValue { forgetStation() } } }
     var password: String { didSet { if password != oldValue { forgetStation() } } }
@@ -24,6 +21,8 @@ final class SetupModel {
     var relay: Relay?
     private(set) var address: StationAddress?
     private(set) var connection = Connection.none
+    /// Shown after a failure, so that a wrong device is easy to spot.
+    private(set) var triedAddresses: [StationAddress] = []
 
     init(configuration: StationConfiguration?) {
         username = configuration?.credential.username ?? ""
@@ -82,33 +81,18 @@ final class SetupModel {
     }
 
     private func connect(to candidates: [StationAddress]) async {
-        var failure: Error = DoorStationError.stationNotFound
-        for candidate in candidates {
-            let client = DoorStationClient(address: candidate, credential: credential)
-            let info: StationInfo
-            do {
-                info = try await client.info()
-            } catch {
-                failure = error
-                continue
-            }
-
-            // It knows the user, so this is the station: no need to ask the others.
-            do {
-                try await Task.sleep(for: Self.pauseBetweenRequests)
-                try await client.checkAccess()
-                accept(info, at: candidate)
-            } catch {
-                connection = .failed(error.localizedDescription)
-            }
-            return
+        triedAddresses = candidates
+        do {
+            accept(try await StationConnector(credential: credential).connect(to: candidates))
+        } catch {
+            connection = .failed(error.localizedDescription)
         }
-        connection = .failed(failure.localizedDescription)
     }
 
-    private func accept(_ info: StationInfo, at candidate: StationAddress) {
-        address = candidate
-        manualAddress = candidate.description
+    private func accept(_ station: StationConnector.Station) {
+        let info = station.info
+        address = station.address
+        manualAddress = station.address.description
         if let relay, !info.relays.contains(relay) { self.relay = nil }
         if relay == nil, info.relays.count == 1 { relay = info.relays.first }
         connection = .connected(info)
