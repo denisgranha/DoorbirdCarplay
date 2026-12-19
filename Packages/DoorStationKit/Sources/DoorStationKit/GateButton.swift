@@ -20,9 +20,8 @@ public struct GateButton: Codable, Equatable, Sendable {
     }
 
     static let armedDuration: TimeInterval = 8
-    /// Outlasts the two requests of an order, and frees the button if the widget
-    /// process is killed while sending.
-    static let sendingDuration: TimeInterval = 35
+    /// Longer than any request, so a killed widget process cannot block the button.
+    static let sendingDuration: TimeInterval = 20
     static let resultDuration: TimeInterval = 8
 
     private var lastPhase = Phase.idle

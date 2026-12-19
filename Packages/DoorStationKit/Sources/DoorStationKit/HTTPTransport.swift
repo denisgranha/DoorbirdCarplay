@@ -33,27 +33,12 @@ public final class URLSessionTransport: HTTPTransport {
         session.finishTasksAndInvalidate()
     }
 
-    /// Asks without credentials first, and repeats the request signed only if the
-    /// answer is a Digest challenge. The signed request is sent once.
     public func get(_ url: URL, credential: StationCredential?) async throws -> HTTPReply {
-        let request = URLRequest(url: url)
-        let reply = try await send(request)
-        guard reply.status == 401,
-              let credential,
-              let challenge = reply.authenticateHeader.flatMap(DigestChallenge.init(header:))
-        else { return reply }
-
-        var signedRequest = request
-        signedRequest.setValue(
-            challenge.authorization(uri: url.requestTarget, credential: credential),
-            forHTTPHeaderField: "Authorization"
-        )
-        return try await send(signedRequest)
-    }
-
-    private func send(_ request: URLRequest) async throws -> HTTPReply {
         do {
-            let (body, response) = try await session.data(for: request, delegate: PassiveDelegate())
+            let (body, response) = try await session.data(
+                for: URLRequest(url: url),
+                delegate: DigestAuthenticator(credential: credential)
+            )
             guard let response = response as? HTTPURLResponse else {
                 throw DoorStationError.unexpectedResponse(status: 0)
             }
@@ -73,27 +58,39 @@ public final class URLSessionTransport: HTTPTransport {
     }
 }
 
-private extension URL {
-    /// The path and query exactly as they travel in the request line.
-    var requestTarget: String {
-        let components = URLComponents(url: self, resolvingAgainstBaseURL: false)
-        let path = components?.percentEncodedPath ?? path
-        return components?.percentEncodedQuery.map { "\(path)?\($0)" } ?? path
-    }
-}
+/// Answers Digest challenges only.
+///
+/// Requests travel over plain HTTP inside the local network or the VPN, so the
+/// password must never be sent with Basic authentication, which would expose it.
+private final class DigestAuthenticator: NSObject, URLSessionTaskDelegate {
+    private let credential: StationCredential?
 
-/// Keeps URLSession from acting on its own: `get` answers the challenges, and
-/// the station never redirects.
-private final class PassiveDelegate: NSObject, URLSessionTaskDelegate {
+    init(credential: StationCredential?) {
+        self.credential = credential
+    }
+
     func urlSession(
         _ session: URLSession,
         task: URLSessionTask,
         didReceive challenge: URLAuthenticationChallenge,
         completionHandler: @escaping (URLSession.AuthChallengeDisposition, URLCredential?) -> Void
     ) {
-        completionHandler(.performDefaultHandling, nil)
+        guard challenge.protectionSpace.authenticationMethod == NSURLAuthenticationMethodHTTPDigest else {
+            completionHandler(.rejectProtectionSpace, nil)
+            return
+        }
+        // One attempt per request: repeated failures lock the user out of the station.
+        guard let credential, challenge.previousFailureCount == 0 else {
+            completionHandler(.performDefaultHandling, nil)
+            return
+        }
+        completionHandler(
+            .useCredential,
+            URLCredential(user: credential.username, password: credential.password, persistence: .none)
+        )
     }
 
+    /// The station never redirects, so a redirect is not followed.
     func urlSession(
         _ session: URLSession,
         task: URLSessionTask,
