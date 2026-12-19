@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import json
 import secrets
+import unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlsplit
 from urllib.request import parse_http_list, parse_keqv_list
@@ -94,6 +95,8 @@ def main() -> None:
     parser.add_argument("--no-watch-always", action="store_true", help="answer 204, as without the permission")
     parser.add_argument("--no-api-operator", action="store_true", help="reject info.cgi, as firmware 000155 does")
     Station.options = parser.parse_args()
+    # macOS may pass "ñ" as "n" plus a tilde; keyboards and curl send one character.
+    Station.options.password = unicodedata.normalize("NFC", Station.options.password)
     print(f"Mock station on port {Station.options.port}. Press Ctrl+C to stop.", flush=True)
     try:
         ThreadingHTTPServer(("", Station.options.port), Station).serve_forever()
