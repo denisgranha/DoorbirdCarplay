@@ -11,8 +11,12 @@ struct CredentialsStep: View {
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .keyboardType(.asciiCapable)
-            SecureField("Password", text: $setup.password)
-                .textContentType(.password)
+            PasswordField(password: $setup.password)
+            if setup.passwordHasOuterSpaces {
+                Label("The password starts or ends with a space. Check that it belongs there.", systemImage: "exclamationmark.triangle")
+                    .font(.footnote)
+                    .foregroundStyle(.orange)
+            }
         } header: {
             Text("The user you just created")
         } footer: {

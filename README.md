@@ -69,7 +69,8 @@ The app uses three calls of the
 
 | Message | Likely cause |
 |---|---|
-| The station rejected this user | Wrong password, or the user lacks "API operator". Firmware 000155 answered 401 to `info.cgi` without it, although the API document does not mention it. |
+| The station rejected this username or password | Wrong password, or the user was created on the indoor monitor. "Devices tried" shows which addresses answered. |
+| The API operator permission is missing | Firmware 000155 answered 401 to `info.cgi` without it, although the API document does not mention it. The setup needs it; opening may not. |
 | The user is valid but may not open the gate | The user lacks "Watch always". |
 | No door station found | The iPhone is on another network, or Local Network access is off in Settings. |
 | It works at home but not outside | The VPN is off, or your provider gives you no public IP address. |

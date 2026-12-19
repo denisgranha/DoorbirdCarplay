@@ -241,6 +241,16 @@
         }
       }
     },
+    "Devices tried": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Equipos probados"
+          }
+        }
+      }
+    },
     "Does not move the gate. Turn Wi-Fi off to test the VPN.": {
       "localizations": {
         "es": {
@@ -327,6 +337,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Guías"
+          }
+        }
+      }
+    },
+    "Hide password": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ocultar contraseña"
           }
         }
       }
@@ -731,6 +751,16 @@
         }
       }
     },
+    "Show password": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar contraseña"
+          }
+        }
+      }
+    },
     "Siri": {
       "localizations": {
         "es": {
@@ -807,6 +837,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "El iPhone en el wifi de casa durante la configuración"
+          }
+        }
+      }
+    },
+    "The password starts or ends with a space. Check that it belongs there.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La contraseña empieza o acaba con un espacio. Comprueba que deba estar ahí."
           }
         }
       }

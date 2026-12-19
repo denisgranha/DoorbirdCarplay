@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import json
 import secrets
+import unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlsplit
 from urllib.request import parse_http_list, parse_keqv_list
@@ -32,6 +33,8 @@ class Station(BaseHTTPRequestHandler):
             return self.challenge()
 
         url = urlsplit(self.path)
+        if url.path == "/bha-api/info.cgi" and self.options.no_api_operator:
+            return self.challenge()
         if url.path == "/bha-api/info.cgi":
             version = {"FIRMWARE": "000155", "RELAYS": RELAYS, "DEVICE-TYPE": "Mock station"}
             return self.reply_json({"RETURNCODE": "1", "VERSION": [version]})
@@ -64,7 +67,7 @@ class Station(BaseHTTPRequestHandler):
         )
 
     def challenge(self) -> None:
-        nonce = secrets.token_hex(16)
+        nonce = f"{secrets.token_hex(4)}:{secrets.token_hex(16)}"
         self.nonces.add(nonce)
         header = f'Digest realm="{REALM}", charset="UTF-8", algorithm=MD5, nonce="{nonce}", qop="auth"'
         self.reply(401, b"<h1>401 Unauthorized</h1>", "text/html", {"WWW-Authenticate": header})
@@ -90,7 +93,10 @@ def main() -> None:
     parser.add_argument("--user", default="abcdef0006")
     parser.add_argument("--password", default="secret")
     parser.add_argument("--no-watch-always", action="store_true", help="answer 204, as without the permission")
+    parser.add_argument("--no-api-operator", action="store_true", help="reject info.cgi, as firmware 000155 does")
     Station.options = parser.parse_args()
+    # macOS may pass "ñ" as "n" plus a tilde; keyboards and curl send one character.
+    Station.options.password = unicodedata.normalize("NFC", Station.options.password)
     print(f"Mock station on port {Station.options.port}. Press Ctrl+C to stop.", flush=True)
     try:
         ThreadingHTTPServer(("", Station.options.port), Station).serve_forever()
