@@ -1,0 +1,7 @@
+// Copy this file to Local.xcconfig. Git ignores the copy.
+
+// Any identifier that is unique to you.
+APP_BUNDLE_ID = com.yourname.gatetap
+
+// Xcode > Settings > Accounts shows your team. Its ID has 10 characters.
+DEVELOPMENT_TEAM = ABCDE12345
