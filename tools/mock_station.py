@@ -66,7 +66,7 @@ class Station(BaseHTTPRequestHandler):
         )
 
     def challenge(self) -> None:
-        nonce = secrets.token_hex(16)
+        nonce = f"{secrets.token_hex(4)}:{secrets.token_hex(16)}"
         self.nonces.add(nonce)
         header = f'Digest realm="{REALM}", charset="UTF-8", algorithm=MD5, nonce="{nonce}", qop="auth"'
         self.reply(401, b"<h1>401 Unauthorized</h1>", "text/html", {"WWW-Authenticate": header})

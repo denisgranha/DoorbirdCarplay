@@ -29,7 +29,7 @@ CALLS = re.compile(
     r"|: LocalizedStringResource = |^\s*case \.\w+: |confirmationDialog\(\s*)" + LITERAL,
     re.MULTILINE,
 )
-TERNARY = re.compile(r"(?:Text|accessibilityValue)\([^\"\n]*\? " + LITERAL + " : " + LITERAL)
+TERNARY = re.compile(r"(?:Text|accessibilityValue|accessibilityLabel)\([^\"\n]*\? " + LITERAL + " : " + LITERAL)
 
 
 def key(literal: str) -> str:

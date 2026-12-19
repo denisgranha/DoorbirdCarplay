@@ -12,13 +12,22 @@ final class URLSessionTransportTests: XCTestCase {
     private let bad = StationCredential(username: "abcdef0006", password: "wrong")
 
     override func setUp() async throws {
+        try await startServer(password: good.password)
+    }
+
+    override func tearDown() {
+        stopServer()
+    }
+
+    private func startServer(password: String) async throws {
         let repository = (0..<5).reduce(URL(fileURLWithPath: #filePath)) { url, _ in
             url.deletingLastPathComponent()
         }
         server = Process()
         server.executableURL = URL(fileURLWithPath: "/usr/bin/env")
         server.arguments = [
-            "python3", repository.appendingPathComponent("tools/mock_station.py").path, "--port", "8123",
+            "python3", repository.appendingPathComponent("tools/mock_station.py").path,
+            "--port", "8123", "--password=\(password)",
         ]
         try server.run()
 
@@ -29,7 +38,7 @@ final class URLSessionTransportTests: XCTestCase {
         XCTFail("The mock station did not start")
     }
 
-    override func tearDown() {
+    private func stopServer() {
         server.terminate()
         server.waitUntilExit()
     }
@@ -52,6 +61,17 @@ final class URLSessionTransportTests: XCTestCase {
     func testReportsAWrongPasswordAsAStatus() async throws {
         let reply = try await get("info.cgi", bad)
         XCTAssertEqual(reply.status, 401)
+    }
+
+    /// curl signs the UTF-8 bytes of the password, and the station accepts that.
+    func testLogsInWithSpecialCharacters() async throws {
+        for password in ["a b:c", #"q"uo\te"#, "&%+#=@/?!$", "contraseña", "precio€"] {
+            stopServer()
+            try await startServer(password: password)
+            let credential = StationCredential(username: good.username, password: password)
+            let reply = try await get("info.cgi", credential)
+            XCTAssertEqual(reply.status, 200, password)
+        }
     }
 
     func testExposesTheRealmWithoutCredentials() async throws {

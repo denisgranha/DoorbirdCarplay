@@ -34,6 +34,11 @@ final class SetupModel {
 
     var usernameCheck: UsernameCheck { UsernameCheck(username) }
 
+    /// Pasting often adds a space or a line break, which the field does not show.
+    var passwordHasOuterSpaces: Bool {
+        password != password.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
     var relays: [Relay] {
         guard case .connected(let info) = connection else { return [] }
         return info.relays
