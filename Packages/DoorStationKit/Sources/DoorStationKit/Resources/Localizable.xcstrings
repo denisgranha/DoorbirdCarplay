@@ -1,0 +1,196 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Cannot reach the station. Check your Wi-Fi or VPN.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede llegar al videoportero. Revisa el wifi o la VPN."
+          }
+        }
+      }
+    },
+    "Door station relay %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relé %@ del videoportero"
+          }
+        }
+      }
+    },
+    "Finish the setup in the app first.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termina antes la configuración en la app."
+          }
+        }
+      }
+    },
+    "No answer": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin respuesta"
+          }
+        }
+      }
+    },
+    "No connection": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conexión"
+          }
+        }
+      }
+    },
+    "No door station found. Check that the iPhone is on your home Wi-Fi and that Local Network access is allowed in Settings, then search again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha encontrado ningún videoportero. Comprueba que el iPhone está en el wifi de casa y que el acceso a la red local está permitido en Ajustes, y busca otra vez."
+          }
+        }
+      }
+    },
+    "Permission missing": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta un permiso"
+          }
+        }
+      }
+    },
+    "Relay %@ on %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relé %1$@ de %2$@"
+          }
+        }
+      }
+    },
+    "Set up in the app": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configúralo en la app"
+          }
+        }
+      }
+    },
+    "Station error": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error del equipo"
+          }
+        }
+      }
+    },
+    "The Keychain refused the operation: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El llavero ha rechazado la operación: %@"
+          }
+        }
+      }
+    },
+    "The station did not answer. Look at the gate before trying again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El videoportero no ha respondido. Mira la puerta antes de volver a intentarlo."
+          }
+        }
+      }
+    },
+    "The station is busy. Try again in a few seconds.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El videoportero está ocupado. Inténtalo de nuevo en unos segundos."
+          }
+        }
+      }
+    },
+    "The station rejected this user. Check the password, and check that the user has the API operator permission.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El videoportero ha rechazado a este usuario. Revisa la contraseña y que tenga el permiso Operador API."
+          }
+        }
+      }
+    },
+    "The user is valid but may not open the gate. Turn on \"Watch always\" for it in the DoorBird app.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El usuario es correcto, pero no puede abrir la puerta. Actívale «Ver siempre en directo» en la app de DoorBird."
+          }
+        }
+      }
+    },
+    "Too many wrong passwords. Wait one minute and try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demasiadas contraseñas erróneas. Espera un minuto e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Try again soon": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera un poco"
+          }
+        }
+      }
+    },
+    "Unexpected answer from the station (%@).": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respuesta inesperada del videoportero (%@)."
+          }
+        }
+      }
+    },
+    "User rejected": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuario rechazado"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

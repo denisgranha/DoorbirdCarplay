@@ -1,0 +1,22 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSLocalNetworkUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GateTap looks for your door station on your home network and sends it the opening order."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GateTap busca tu videoportero en la red de casa y le envía la orden de apertura."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

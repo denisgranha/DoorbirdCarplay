@@ -1,0 +1,1056 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "A DoorBird door station on your home network": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un videoportero DoorBird en la red de tu casa"
+          }
+        }
+      }
+    },
+    "A DoorBird username has six characters and four digits, like abcdef0006.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un usuario de DoorBird tiene seis caracteres y cuatro cifras, como abcdef0006."
+          }
+        }
+      }
+    },
+    "A VPN to your home, to open from outside": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una VPN a tu casa, para abrir desde fuera"
+          }
+        }
+      }
+    },
+    "A name with two parts is a relay on a paired device, such as an indoor monitor or a door controller.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un nombre con dos partes es un relé de un equipo vinculado, como un monitor interior o un controlador de puertas."
+          }
+        }
+      }
+    },
+    "API operator": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operador API"
+          }
+        }
+      }
+    },
+    "Access from the car": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acceso desde el coche"
+          }
+        }
+      }
+    },
+    "Allowed IPs": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IP permitidas"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atrás"
+          }
+        }
+      }
+    },
+    "Button in CarPlay": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botón en CarPlay"
+          }
+        }
+      }
+    },
+    "CarPlay and Siri": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CarPlay y Siri"
+          }
+        }
+      }
+    },
+    "Check connection": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobar conexión"
+          }
+        }
+      }
+    },
+    "Check it": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compruébalo"
+          }
+        }
+      }
+    },
+    "Choose the relay": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige el relé"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar"
+          }
+        }
+      }
+    },
+    "Compare the router's WAN address with the one a \"what is my IP\" website shows. If they differ, put your provider's router in bridge mode or ask your provider for a public address.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compara la dirección WAN del router con la que muestra una web de «cuál es mi IP». Si no coinciden, pon el router de tu operadora en modo bridge o pídele una dirección pública."
+          }
+        }
+      }
+    },
+    "Connect to your home Wi-Fi and allow Local Network access when iOS asks. The search takes a few seconds. If you have just answered that question, search again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conéctate al wifi de casa y permite el acceso a la red local cuando iOS lo pida. La búsqueda tarda unos segundos. Si acabas de responder a esa pregunta, busca otra vez."
+          }
+        }
+      }
+    },
+    "Connecting…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando…"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
+          }
+        }
+      }
+    },
+    "Could not delete": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido borrar"
+          }
+        }
+      }
+    },
+    "Could not save": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido guardar"
+          }
+        }
+      }
+    },
+    "Create a user": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea un usuario"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar"
+          }
+        }
+      }
+    },
+    "Delete my details": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar mis datos"
+          }
+        }
+      }
+    },
+    "Delete the station details from this iPhone?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Borrar los datos del videoportero de este iPhone?"
+          }
+        }
+      }
+    },
+    "Does not move the gate. Turn Wi-Fi off to test the VPN.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No mueve la puerta. Apaga el wifi para probar la VPN."
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        }
+      }
+    },
+    "Enter a local address such as 192.168.1.50.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe una dirección local, como 192.168.1.50."
+          }
+        }
+      }
+    },
+    "Enter it by hand": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escríbela a mano"
+          }
+        }
+      }
+    },
+    "Find the station": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busca el videoportero"
+          }
+        }
+      }
+    },
+    "For a shorter phrase, create a shortcut with the \"Open Gate\" action in the Shortcuts app and give it the name you want to say.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para una frase más corta, crea un atajo con la acción «Abrir puerta» en la app Atajos y ponle el nombre que quieras decir."
+          }
+        }
+      }
+    },
+    "Garage": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garaje"
+          }
+        }
+      }
+    },
+    "Gate name": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre de la puerta"
+          }
+        }
+      }
+    },
+    "Guides": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guías"
+          }
+        }
+      }
+    },
+    "History, Motion and Geofencing": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial, Movimiento y Geocercado"
+          }
+        }
+      }
+    },
+    "IP address": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirección IP"
+          }
+        }
+      }
+    },
+    "In the car, swipe to the widgets, left of the CarPlay dashboard.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En el coche, desliza hasta los widgets, a la izquierda del panel de CarPlay."
+          }
+        }
+      }
+    },
+    "Independent project, not affiliated with DoorBird.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyecto independiente, sin relación con DoorBird."
+          }
+        }
+      }
+    },
+    "Its administrator login, whose username ends in 0000": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Su cuenta de administrador, cuyo usuario acaba en 0000"
+          }
+        }
+      }
+    },
+    "Log in to the **door station**, not the indoor monitor, with the username that ends in 0000.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entra en el **videoportero**, no en el monitor interior, con el usuario que acaba en 0000."
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre"
+          }
+        }
+      }
+    },
+    "Needs iOS 26 or later and a car with a touchscreen. The same widget works on the Home Screen.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requiere iOS 26 o posterior y un coche con pantalla táctil. El mismo widget funciona en la pantalla de inicio."
+          }
+        }
+      }
+    },
+    "Never open a router port to the station itself.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No abras nunca un puerto del router hacia el videoportero."
+          }
+        }
+      }
+    },
+    "Not needed.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hacen falta."
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aceptar"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivado"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activado"
+          }
+        }
+      }
+    },
+    "On this iPhone": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En este iPhone"
+          }
+        }
+      }
+    },
+    "On your router": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En tu router"
+          }
+        }
+      }
+    },
+    "Only the relay of your gate. Keep all if unsure.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo el relé de tu puerta. Si dudas, déjalos todos."
+          }
+        }
+      }
+    },
+    "Open Gate": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir puerta"
+          }
+        }
+      }
+    },
+    "Open gate": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir puerta"
+          }
+        }
+      }
+    },
+    "Open now": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir ahora"
+          }
+        }
+      }
+    },
+    "Open the DoorBird app": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir la app de DoorBird"
+          }
+        }
+      }
+    },
+    "Open the DoorBird app and go to Settings → Administration.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la app de DoorBird y ve a Ajustes → Administración."
+          }
+        }
+      }
+    },
+    "Open the user's permissions and set them as shown below, then save every screen.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre los permisos del usuario, déjalos como se muestra abajo y guarda en todas las pantallas."
+          }
+        }
+      }
+    },
+    "Open your gate from the car, with a button in CarPlay or with Siri.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la puerta desde el coche, con un botón en CarPlay o con Siri."
+          }
+        }
+      }
+    },
+    "Opens even when nobody has rung.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permite abrir aunque nadie haya llamado."
+          }
+        }
+      }
+    },
+    "Order sent": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orden enviada"
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contraseña"
+          }
+        }
+      }
+    },
+    "Permissions": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permisos"
+          }
+        }
+      }
+    },
+    "Ready to open": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo listo para abrir"
+          }
+        }
+      }
+    },
+    "Relay": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relé"
+          }
+        }
+      }
+    },
+    "Relay access": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acceso a relés"
+          }
+        }
+      }
+    },
+    "Reserve the station's IP address so that it never changes.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reserva la dirección IP del videoportero para que no cambie nunca."
+          }
+        }
+      }
+    },
+    "Run the setup again": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repetir la configuración"
+          }
+        }
+      }
+    },
+    "Save its password now. DoorBird will not show it again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guarda ahora su contraseña. DoorBird no volverá a mostrarla."
+          }
+        }
+      }
+    },
+    "Say \"Hey Siri, open the garage with GateTap\".": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di «Oye Siri, abre el garaje con GateTap»."
+          }
+        }
+      }
+    },
+    "Scan the client's QR code with the WireGuard app.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanea el código QR del cliente con la app de WireGuard."
+          }
+        }
+      }
+    },
+    "Search my network": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar en mi red"
+          }
+        }
+      }
+    },
+    "Sending…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviando…"
+          }
+        }
+      }
+    },
+    "Sends the opening order to your door station.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envía la orden de apertura a tu videoportero."
+          }
+        }
+      }
+    },
+    "Set Allowed IPs to the value below, so that only the station goes through the VPN.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pon en IP permitidas el valor de abajo, para que solo el videoportero pase por la VPN."
+          }
+        }
+      }
+    },
+    "Setup progress": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progreso de la configuración"
+          }
+        }
+      }
+    },
+    "Siri": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri"
+          }
+        }
+      }
+    },
+    "Siri opens without a second confirmation, also while the iPhone is locked.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri abre sin pedir una segunda confirmación, también con el iPhone bloqueado."
+          }
+        }
+      }
+    },
+    "Some firmware versions need it to list the relays.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algunas versiones de firmware lo exigen para listar los relés."
+          }
+        }
+      }
+    },
+    "Station": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videoportero"
+          }
+        }
+      }
+    },
+    "Tap once to arm it and again to open.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca una vez para prepararlo y otra para abrir."
+          }
+        }
+      }
+    },
+    "Test this relay": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probar este relé"
+          }
+        }
+      }
+    },
+    "The gate will move. Make sure nobody is near it.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La puerta se moverá. Asegúrate de que no haya nadie cerca."
+          }
+        }
+      }
+    },
+    "The iPhone on your home Wi-Fi during setup": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El iPhone en el wifi de casa durante la configuración"
+          }
+        }
+      }
+    },
+    "The station answers only on your home network. A WireGuard VPN lets the iPhone reach it from the street, without any server of ours.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El videoportero solo responde en la red de tu casa. Una VPN WireGuard permite que el iPhone llegue a él desde la calle, sin ningún servidor nuestro."
+          }
+        }
+      }
+    },
+    "The station lists no relay for this user. Give it relay access in the DoorBird app, then go back and search again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El videoportero no muestra ningún relé para este usuario. Dale acceso a relés en la app de DoorBird, vuelve atrás y busca otra vez."
+          }
+        }
+      }
+    },
+    "The user you just created": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El usuario que acabas de crear"
+          }
+        }
+      }
+    },
+    "The username looks like abcdef0006.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El usuario tiene la forma abcdef0006."
+          }
+        }
+      }
+    },
+    "This is the administrator. Use the new user instead, so that the app holds as few permissions as possible.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este es el administrador. Usa el usuario nuevo, para que la app tenga los mínimos permisos posibles."
+          }
+        }
+      }
+    },
+    "This moves the real gate. Keep it in sight and clear.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esto mueve la puerta de verdad. Tenla a la vista y despejada."
+          }
+        }
+      }
+    },
+    "Tip: once everything works, turn off API operator for this user and check that the gate still opens. If it does not, turn it on again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consejo: cuando todo funcione, quita Operador API a este usuario y comprueba que la puerta sigue abriendo. Si no abre, vuelve a activarlo."
+          }
+        }
+      }
+    },
+    "Turn Wi-Fi off and use \"Check connection\" on the main screen. It does not move the gate.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apaga el wifi y usa «Comprobar conexión» en la pantalla principal. No mueve la puerta."
+          }
+        }
+      }
+    },
+    "Turn on On-Demand for mobile data and for Wi-Fi, except your home Wi-Fi.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa On-Demand para datos móviles y para wifi, excepto el de tu casa."
+          }
+        }
+      }
+    },
+    "Turn on dynamic DNS if your public address changes.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa el DNS dinámico si tu dirección pública cambia."
+          }
+        }
+      }
+    },
+    "Turn on its WireGuard server and add the iPhone as a client. If it has none, use a Raspberry Pi or a NAS.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa su servidor WireGuard y añade el iPhone como cliente. Si no tiene, usa una Raspberry Pi o un NAS."
+          }
+        }
+      }
+    },
+    "Under Users, add a new user for this app only.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En Usuarios, añade uno nuevo solo para esta app."
+          }
+        }
+      }
+    },
+    "Under Widgets, add the GateTap widget.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En Widgets, añade el de GateTap."
+          }
+        }
+      }
+    },
+    "Use this address": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar esta dirección"
+          }
+        }
+      }
+    },
+    "Useful when the station is on another network. The DoorBird app shows the address under Settings → Administration → Search. Pick the door station, not the indoor monitor.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Útil si el videoportero está en otra red. La app de DoorBird muestra la dirección en Ajustes → Administración → Buscar. Elige el videoportero, no el monitor interior."
+          }
+        }
+      }
+    },
+    "User details": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos del usuario"
+          }
+        }
+      }
+    },
+    "Username": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuario"
+          }
+        }
+      }
+    },
+    "Watch always": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver siempre en directo"
+          }
+        }
+      }
+    },
+    "Welcome": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te damos la bienvenida"
+          }
+        }
+      }
+    },
+    "What you need": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué necesitas"
+          }
+        }
+      }
+    },
+    "WireGuard guide": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guía de WireGuard"
+          }
+        }
+      }
+    },
+    "With its own user you can revoke this app at any time without touching the others.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con un usuario propio puedes retirar el acceso a esta app cuando quieras sin tocar los demás."
+          }
+        }
+      }
+    },
+    "With the car parked, open Settings → General → CarPlay on the iPhone and choose your car.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con el coche aparcado, abre Ajustes → General → CarPlay en el iPhone y elige tu coche."
+          }
+        }
+      }
+    },
+    "Your details stay in this iPhone's Keychain. The app talks only to your door station.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus datos se quedan en el llavero de este iPhone. La app solo habla con tu videoportero."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
